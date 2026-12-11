@@ -1,0 +1,1 @@
+Premium Edu o'rnatuvchilari
